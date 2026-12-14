@@ -97,4 +97,4 @@ def joueur(dico, tour):
                 tour += 1
                 break
 
-joueur(dico, tour=13)
+joueur(dico, tour=1)
